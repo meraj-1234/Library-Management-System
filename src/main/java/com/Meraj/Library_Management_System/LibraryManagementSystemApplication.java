@@ -1,0 +1,15 @@
+package com.Meraj.Library_Management_System;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.autoconfigure.domain.EntityScan;
+
+
+@SpringBootApplication
+@EntityScan("com.Meraj.Library_Management_System.Entity")
+public class LibraryManagementSystemApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(LibraryManagementSystemApplication.class, args);
+	}
+
+}
